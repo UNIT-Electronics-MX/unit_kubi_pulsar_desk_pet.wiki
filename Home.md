@@ -16,7 +16,7 @@ Kubi can display emotions, react to movement, enter idle animation modes, visual
 </div>
 
 <div align="center">
-  <img src="assets/kubi.png" width="450px" alt="Kubi Desk Pet">
+  <img src="assets\General\kubi.png" width="450px" alt="Kubi Desk Pet">
 </div>
 
 
