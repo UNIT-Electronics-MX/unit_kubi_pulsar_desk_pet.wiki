@@ -39,15 +39,18 @@ Kubi is based on a modular architecture that allows multiple peripherals and sen
 
 Main subsystems include:
 
-| Module | Function |
-|---|---|
-| Pulsar ESP32-C6/H2 | Main processing and connectivity |
-| OLED SSD1306 | Facial expressions and status visualization |
-| BMI270 IMU | Motion and orientation sensing |
-| LiPo Battery System | Portable power supply |
-| QWIIC Expansion Hub | Modular sensor connectivity |
-| DevLab Ecosystem Modules | Future expansion support |
+<div align="center">
 
+| Module | Function | Sugested Link(s) | 
+|:---:|:---:|:---:|
+| Pulsar ESP32-C6/H2 | Main processing and connectivity | [UNIT Electronics](https://uelectronics.com/producto/unit-pulsar-esp32-c6/) / [UNIT Electronics](https://uelectronics.com/producto/pulsar-esp32-h2-ble5-thread-zigbee-unit-devlab/) |
+| OLED SSD1306 | Facial expressions and status visualization | [UNIT Electronics](https://uelectronics.com/producto/display-oled-azul-y-blanco-128x64-0-96-i2c-ssd1306/) |
+| BMI270 IMU | Motion and orientation sensing | [UNIT Electronics](https://uelectronics.com/producto/bmi270-sensor-inercial-imu-6dof-i2c-spi-unit-devlab/) |
+| LiPo Battery System | Portable power supply | [UNIT Electronics](https://uelectronics.com/producto/bateria-lipo-3-7v-400mah-602035/) |
+| QWIIC Expansion Hub | Modular sensor connectivity | [UNIT/DevLab Wiki](https://wiki.uelectronics.com/) |
+| DevLab Ecosystem Modules | Future expansion support | [UNIT/DevLab Wiki](https://wiki.uelectronics.com/) |
+
+</div>
 
 ## License
 
