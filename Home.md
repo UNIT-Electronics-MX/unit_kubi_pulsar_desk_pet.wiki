@@ -45,15 +45,15 @@ Main subsystems include:
 | Pulsar ESP32-C6/H2 | Main processing and connectivity | [UNIT Electronics](https://uelectronics.com/producto/unit-pulsar-esp32-c6/) / [UNIT Electronics](https://uelectronics.com/producto/pulsar-esp32-h2-ble5-thread-zigbee-unit-devlab/) |
 | OLED SSD1306 | Facial expressions and status visualization | [UNIT Electronics](https://uelectronics.com/producto/display-oled-azul-y-blanco-128x64-0-96-i2c-ssd1306/) |
 | BMI270 IMU | Motion and orientation sensing | [UNIT Electronics](https://uelectronics.com/producto/bmi270-sensor-inercial-imu-6dof-i2c-spi-unit-devlab/) |
-  <img src="assets/rotation_animation.gif" width="450px" alt="Kubi 3D Rotation">
-  <p><i>3D rotating view of the Kubi Desk Pet</i></p>
-</div>
-
-<div align="center">
 | LiPo Battery System | Portable power supply | [UNIT Electronics](https://uelectronics.com/producto/bateria-lipo-3-7v-400mah-602035/) |
 | QWIIC Expansion Hub | Modular sensor connectivity | [UNIT/DevLab Wiki](https://wiki.uelectronics.com/) |
 | DevLab Ecosystem Modules | Future expansion support | [UNIT/DevLab Wiki](https://wiki.uelectronics.com/) |
 
+</div>
+
+<div align="center">
+  <img src="assets/rotation_animation.gif" width="300px" alt="Kubi 3D Rotation">
+  <p><i>3D rotating view of the Kubi Desk Pet</i></p>
 </div>
 
 ## License
