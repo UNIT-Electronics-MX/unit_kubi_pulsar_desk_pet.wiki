@@ -21,7 +21,7 @@ Kubi can display emotions, react to movement, enter idle animation modes, visual
 
 <div align="center">
   <img src="assets/rotation_animation.gif" width="450px" alt="Kubi 3D Rotation">
-  <p><i>Vista rotativa 3D del Kubi Desk Pet</i></p>
+  <p><i>3D rotating view of the Kubi Desk Pet</i></p>
 </div>
 
 
