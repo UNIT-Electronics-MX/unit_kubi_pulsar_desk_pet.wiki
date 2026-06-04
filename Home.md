@@ -16,7 +16,7 @@ Kubi can display emotions, react to movement, enter idle animation modes, visual
 </div>
 
 <div align="center">
-  <img src="assets\General\kubi.png" width="450px" alt="Kubi Desk Pet">
+  <img src="./assets/General/kubi.png" width="450px" alt="Kubi Desk Pet">
 </div>
 
 ## Features
@@ -30,7 +30,6 @@ Kubi can display emotions, react to movement, enter idle animation modes, visual
 - Interactive idle and reaction states
 - Designed for experimentation and education
 - Compatible with Arduino, MicroPython, and native SDK development
-
 
 # System Architecture
 
@@ -61,9 +60,6 @@ Main subsystems include:
 All hardware and documentation in this project are licensed under the **MIT License**.  
 Please refer to [`LICENSE.md`](LICENSE.md) for full terms.
 
-
-
 <div align="center">
   <sub>Template created by UNIT Electronics • Adapt this file to document your board!</sub>
 </div>
-
