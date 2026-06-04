@@ -19,6 +19,11 @@ Kubi can display emotions, react to movement, enter idle animation modes, visual
   <img src="./assets/General/kubi.png" width="450px" alt="Kubi Desk Pet">
 </div>
 
+## Project Resources
+
+- Main code repository: [UNIT-Electronics-MX/unit_kubi_pulsar_desk_pet](https://github.com/UNIT-Electronics-MX/unit_kubi_pulsar_desk_pet)
+- Mechanics files: [hardware/mechanics](https://github.com/UNIT-Electronics-MX/unit_kubi_pulsar_desk_pet/tree/main/hardware/mechanics)
+
 ## Features
 
 - Animated emotional expressions on OLED display
