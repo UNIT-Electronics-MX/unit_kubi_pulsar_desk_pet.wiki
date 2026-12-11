@@ -207,7 +207,8 @@ def main():
         600,   # Step2-2
         600,   # Step2-3
         600,   # Step2-4
-        800,   # Step3
+        700,   # Step3-1
+        800,   # Step3-2
         700,   # Step4-1
         600,   # Step4-2
         700,   # Step5-1

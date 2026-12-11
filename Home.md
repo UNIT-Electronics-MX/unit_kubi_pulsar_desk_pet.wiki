@@ -23,6 +23,7 @@ Kubi can display emotions, react to movement, enter idle animation modes, visual
 
 - Main code repository: [UNIT-Electronics-MX/unit_kubi_pulsar_desk_pet](https://github.com/UNIT-Electronics-MX/unit_kubi_pulsar_desk_pet)
 - Mechanics files: [hardware/mechanics](https://github.com/UNIT-Electronics-MX/unit_kubi_pulsar_desk_pet/tree/main/hardware/mechanics)
+- Product reference manual (PDF, Spanish): [unit_product_reference_v_1_1_0_kubi.pdf](https://unit-electronics-mx.github.io/unit_kubi_pulsar_desk_pet/hardware/product-reference/unit_product_reference_v_1_1_0_kubi.pdf)
 
 ## Features
 
